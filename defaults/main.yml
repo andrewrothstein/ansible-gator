@@ -1,6 +1,6 @@
 ---
 # defaults file for gator
-gator_ver: 3.21.0
+gator_ver: 3.23.1
 gator_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -198,3 +198,53 @@ gator_checksums:
     linux-amd64: sha256:d85bae9d8b0cb8341e267217e76ac77fdd67307f18fd79dc79332e81f0c482ba
     # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.21.0/gator-v3.21.0-linux-arm64.tar.gz
     linux-arm64: sha256:d98ed67f58d93f1e107b0a726ef1e448f27f1c0b2bd950828215d6eb8658fc44
+  # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.21.1/sha256sums.txt
+  '3.21.1':
+    # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.21.1/gator-v3.21.1-darwin-amd64.tar.gz
+    darwin-amd64: sha256:6a7ae46cc559ef7572c36cb6089bda35e1c5f6c7ba3e1889e3bf69506635ea17
+    # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.21.1/gator-v3.21.1-darwin-arm64.tar.gz
+    darwin-arm64: sha256:8cc1acabf1254646bc92ac9fc965cd52201dc575fac19035fe32ddbe10d9f4d2
+    # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.21.1/gator-v3.21.1-linux-amd64.tar.gz
+    linux-amd64: sha256:ba8289929154a20dc24e77b4f90ca12a50ef3e1266ac7693df87fd4ab538e56e
+    # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.21.1/gator-v3.21.1-linux-arm64.tar.gz
+    linux-arm64: sha256:967396fe76ec43503c4a4eae14ab5ee4ea9fbc9fa1a32ab0e5408c1ab05e490b
+  # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.22.0/sha256sums.txt
+  '3.22.0':
+    # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.22.0/gator-v3.22.0-darwin-amd64.tar.gz
+    darwin-amd64: sha256:7018a6a3ab98709323cafa8ec70ff8898980b4223baa676903b07c4fa1e34e43
+    # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.22.0/gator-v3.22.0-darwin-arm64.tar.gz
+    darwin-arm64: sha256:daa060423355aeed00084ea2bad60bd35b29d22b44fecadd95e6ce83e829bcb5
+    # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.22.0/gator-v3.22.0-linux-amd64.tar.gz
+    linux-amd64: sha256:45ba8c54a22261473bddf6f4f18b154058d45b0c64f3e7a67b2fa781f0791800
+    # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.22.0/gator-v3.22.0-linux-arm64.tar.gz
+    linux-arm64: sha256:9f908529f7c78884b281932bf860bc93828e28f16730f618b98b51b3d3d0ea53
+  # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.22.2/sha256sums.txt
+  '3.22.2':
+    # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.22.2/gator-v3.22.2-darwin-amd64.tar.gz
+    darwin-amd64: sha256:b989fa9dfb7838c74dd99e39a21e87b5ac3c3a2b373e8c2125ac9a21d830486c
+    # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.22.2/gator-v3.22.2-darwin-arm64.tar.gz
+    darwin-arm64: sha256:5069ff3938b7b241afede4cb86adbafd71e9f541dbf586845436b3404302a3bf
+    # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.22.2/gator-v3.22.2-linux-amd64.tar.gz
+    linux-amd64: sha256:077240de02ee228ed0228a060c898d83634cbb63b92540b81e131918ea83b625
+    # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.22.2/gator-v3.22.2-linux-arm64.tar.gz
+    linux-arm64: sha256:f77c0c6030e4cf67516d8b53ce0ae3786f018f240752f2854535eecd3aa299a4
+  # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.23.0/sha256sums.txt
+  '3.23.0':
+    # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.23.0/gator-v3.23.0-darwin-amd64.tar.gz
+    darwin-amd64: sha256:f5603933d14ab904a80675a24ce2fd5475bf474c20dcdc89aee69590b71db663
+    # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.23.0/gator-v3.23.0-darwin-arm64.tar.gz
+    darwin-arm64: sha256:ceb125a0e75cd393c7f56b16a0a257973e775d87d4789e1160a3cedf42b24abd
+    # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.23.0/gator-v3.23.0-linux-amd64.tar.gz
+    linux-amd64: sha256:fd4ade62877eeb115a1594e8b58d5885b5e8b9ec79a703d36d172868483510cf
+    # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.23.0/gator-v3.23.0-linux-arm64.tar.gz
+    linux-arm64: sha256:0f0af7c3f23143d476dda8da99da550546c392ffc8220f28f79f28acca46ef3a
+  # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.23.1/sha256sums.txt
+  '3.23.1':
+    # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.23.1/gator-v3.23.1-darwin-amd64.tar.gz
+    darwin-amd64: sha256:4318b3ce4bc115ed861ff4a1df26ad1ddf3ae0c7907f20caac85affd400af39e
+    # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.23.1/gator-v3.23.1-darwin-arm64.tar.gz
+    darwin-arm64: sha256:dc96df4a0bad0427b36d2b10473801528ca5bdb00f2addb34d17bb7d706ed99b
+    # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.23.1/gator-v3.23.1-linux-amd64.tar.gz
+    linux-amd64: sha256:c268d7b809c9fe59a110ab0bf7c296ab00b0b6c894c209cd15e94194590291bb
+    # https://github.com/open-policy-agent/gatekeeper/releases/download/v3.23.1/gator-v3.23.1-linux-arm64.tar.gz
+    linux-arm64: sha256:2d4bd0e28e708c2893a66fdca652f1d775b23fc5a3c07571fd314ba06d19ff2b
